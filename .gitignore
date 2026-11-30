@@ -1,0 +1,56 @@
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.vs/
+*.swp
+*.iml
+
+# ---------- Environment / secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Go (order-service) ----------
+order-service/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+go.work
+go.work.sum
+
+# ---------- .NET (payment-service) ----------
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userprefs
+TestResults/
+*.trx
+project.lock.json
+artifacts/
+
+# ---------- Java / Spring Boot (restaurant-service) ----------
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+hs_err_pid*
+.gradle/
+build/
+
+# ---------- Docker / local data ----------
+deploy/data/
+*.pid
+
+# ---------- .NET environment-specific settings ----------
+appsettings.*.json
+!appsettings.json
